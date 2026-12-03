@@ -7,7 +7,7 @@ Analyser et visualiser la cinétique de croissance bactérienne à partir de mes
 - **Paramètre mesuré :** Densité optique à 600 nm ($\text{DO}_{600}$).
 - **Fréquence et durée :** Mesure horaire pendant **12 heures** (13 points temporels de $t = 0\text{ h}$ à $t = 12\text{ h}$).
 
-## Auteur
+## réalisé par
 [BENKADDOUR / SARRA]
 
 ## Licence
